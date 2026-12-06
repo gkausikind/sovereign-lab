@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/data-protection-assessment/:path*",
+      "destination": "https://assessment.ghoshk.com/data-protection-assessment/:path*"
+    }
+  ]
+}
