@@ -17,12 +17,12 @@ export default function Page(){
   return (
     <div className="min-h-screen bg-[#0A0A0B] text-white p-8">
       <div className="max-w-6xl mx-auto">
-        <div className="text-xs tracking-widest text-cyan-400">PROJECT SOVEREIGN // DAY 02</div>
+        <div className="text-xs tracking-widest text-cyan-400">LIVE LAB // RISK</div>
         <h1 className="mt-2 text-4xl font-bold">Risk Taxonomy + Risk Register</h1>
-        <p className="mt-2 text-zinc-400">Every regulation from Day 01 mapped to a CRO-trackable risk. Download = Excel-ready CSV.</p>
+        <p className="mt-2 text-zinc-400">Every regulation mapped to a CRO-trackable risk. Download = Excel-ready CSV.</p>
         <div className="mt-6 flex gap-3">
           <button onClick={download} className="px-5 py-3 rounded-xl bg-white text-black font-semibold">{downloading? "Downloading..." : "Download Risk Register Excel"}</button>
-          <a href="/lab/day-01-regulations" className="px-5 py-3 rounded-xl border border-zinc-700">← Day 01 Corpus</a>
+          <a href="/lab/day-01-regulations" className="px-5 py-3 rounded-xl border border-zinc-700">← Regulatory Corpus</a>
         </div>
         <div className="mt-8 grid gap-3">
           {risks.map((r:any)=>(

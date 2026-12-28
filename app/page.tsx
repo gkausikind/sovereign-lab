@@ -1,101 +1,173 @@
+const services = [
+  {
+    name: "Compliance Advisory",
+    text: "Regulatory interpretation and control design across RBI, DPDP Act 2023 and GDPR, translated into obligations teams can implement.",
+  },
+  {
+    name: "Risk",
+    text: "Risk taxonomy, registers and control mapping that connect regulation to accountable owners and evidence.",
+  },
+  {
+    name: "Analytics",
+    text: "Decision-grade analysis of compliance, surveillance and portfolio data, with methods a reviewer can reproduce.",
+  },
+  {
+    name: "AI",
+    text: "AI governance, policy checks and audit trails for models and agents handling regulated data.",
+  },
+  {
+    name: "Technology",
+    text: "Working prototypes and production-minded builds that prove the control, not just describe it.",
+  },
+    {
+    name: "Data Protection Assessment",
+    text: "A structured RBI, DPDP and GDPR assessment that produces an evidence pack and a prioritised fix list.",
+  },
+];
+
+const labs = [
+  {
+    category: "Regulation",
+    title: "Regulatory Corpus",
+    text: "RBI, DPDP Act 2023 and GDPR Articles 44 to 49 in one searchable source of truth.",
+    href: "/lab/day-01-regulations",
+    status: "Live",
+  },
+  {
+    category: "Risk",
+    title: "Risk Taxonomy and Risk Register",
+    text: "Eight risks mapped to the regulatory corpus, in a downloadable CSV a chief risk officer can open.",
+    href: "/lab/day-02-risk-taxonomy",
+    status: "Live",
+  },
+  {
+    category: "Governance",
+    title: "Policy Check Agent",
+    text: "Blocks Aadhaar, PAN and payment data from leaving approved regions, mapped to regulation and risk IDs.",
+    href: "/lab/day-03-policy-check",
+    status: "Live",
+  },
+  {
+    category: "Audit",
+    title: "Audit Trail and Tamper-Proof Log",
+    text: "Every block decision saved with audit ID, timestamp, regulation ID, risk ID and hash chain. Exportable for audit.",
+    href: "/lab/day-04-audit-trail",
+    status: "Live",
+  },
+  {
+    category: "AI Security",
+    title: "Sandboxing for Sensitive Data",
+    text: "PII stays inside an isolated microVM. Network, file and console leaks are blocked. Only the hash leaves.",
+    href: "/lab/day-05-sandboxing",
+    status: "Live",
+  },
+  {
+    category: "Data Residency",
+    title: "Cloud Storage Concepts",
+    text: "S3, GCS and Azure Blob compared by region. Where bank data physically lives, and why it matters.",
+    href: "/lab/cloud-storage-101",
+    status: "Concept",
+  },
+];
+
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#0A0A0B] text-white">
-      <div className="max-w-6xl mx-auto p-8">
-        {/* Header */}
-        <div className="flex justify-between items-center">
-          <div className="text-xs tracking-[0.3em] text-zinc-500">GHOSHK.COM</div>
-          <a href="https://github.com/gkausikind/sovereign-lab" target="_blank" className="text-xs text-zinc-500 hover:text-white">GitHub →</a>
-        </div>
+    <div className="min-h-screen bg-[#F7F3EA] text-[#14243E]">
+      <div className="mx-auto max-w-6xl px-6 py-8 md:px-8">
+        <header className="flex flex-wrap items-center justify-between gap-4 border-b border-[#D8CDB4] pb-6">
+          <a href="/" className="leading-tight">
+            <div className="font-serif text-2xl font-semibold tracking-wide">K Ghosh</div>
+            <div className="text- uppercase tracking-[0.25em] text-[#8A6D2F]">
+              Compliance · Risk · Analytics · AI · Tech
+            </div>
+          </a>
+          <nav className="flex items-center gap-5 text-sm font-medium">
+            <a href="#services" className="hover:text-[#8A6D2F]">Services</a>
+            <a href="#labs" className="hover:text-[#8A6D2F]">Labs</a>
+            <a href="/data-protection-assessment" className="hover:text-[#8A6D2F]">Assessment</a>
+            <a href="#contact" className="rounded-full bg-[#0F2340] px-4 py-2 text-white hover:bg-[#1B3A66]">Contact</a>
+          </nav>
+        </header>
 
-        <div className="mt-16">
-          <div className="text-xs tracking-widest text-cyan-400">PROJECT SOVEREIGN // 30 DAY LAB</div>
-          <h1 className="mt-3 text-5xl font-bold tracking-tight">Data Sovereignty Control Plane for Banks in India</h1>
-          <p className="mt-4 max-w-2xl text-zinc-400">
-            Building the EASY COMPLIANCE check framework! RBI + DPDP Act 2023 + GDPR. No hallucinations. 
-            Every day ships a tangible artifact live on ghoshk.com/lab.
+        <section className="mt-10 rounded-3xl bg-[#0F2340] px-6 py-12 text-white md:px-12 md:py-16">
+          <div className="text-xs uppercase tracking-[0.3em] text-[#D9B45B]">
+            Compliance Advisory · Risk · Analytics · AI · Technology
+          </div>
+          <h1 className="mt-4 max-w-3xl font-serif text-4xl font-semibold leading-tight md:text-5xl">
+            Regulation, risk and AI governance, built into working systems.
+          </h1>
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#C9D4E6]">
+            Advisory and hands-on builds for banks and regulated firms working through
+            RBI, DPDP Act 2023 and GDPR obligations. Every claim on this site links to
+            a live artifact you can open, test and audit.
           </p>
-        </div>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <a href="/data-protection-assessment" className="rounded-full bg-[#C19A3D] px-5 py-3 text-sm font-semibold text-[#0F2340] hover:bg-[#D9B45B]">
+              Start the data protection assessment
+            </a>
+            <a href="#labs" className="rounded-full border border-[#48638C] px-5 py-3 text-sm font-semibold text-white hover:border-[#D9B45B]">
+              Explore the live labs
+            </a>
+          </div>
+        </section>
 
-        {/* Lab Grid */}
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-4">
+        <section id="services" className="mt-16">
+          <div className="text-xs uppercase tracking-[0.3em] text-[#8A6D2F]">Services</div>
+          <h2 className="mt-2 font-serif text-3xl font-semibold">What I help with</h2>
+          <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {services.map((service) => (
+              <div key={service.name} className="rounded-2xl border border-[#E0D5B8] bg-white p-6">
+                <h3 className="font-serif text-xl font-semibold">{service.name}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#4A5A73]">{service.text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
 
-          {/* DAY 01 */}
-          <a href="/lab/day-01-regulations" className="group p-6 rounded-2xl border border-zinc-800 bg-zinc-900/50 hover:bg-zinc-900 hover:border-cyan-500/30 transition">
-            <div className="flex justify-between items-start">
-              <span className="text-xs px-2 py-1 rounded bg-green-500/10 text-green-300 border border-green-500/20">LIVE</span>
-              <span className="text-xs text-zinc-500">DAY 01</span>
-            </div>
-            <h3 className="mt-4 text-xl font-semibold group-hover:text-cyan-400 transition">Regulatory Corpus</h3>
-            <p className="mt-2 text-sm text-zinc-400">RBI + DPDP Act 2023 + GDPR Art 44-49. Searchable source of truth for all future agents.</p>
-            <div className="mt-4 text-xs text-zinc-500">ghoshk.com/lab/day-01-regulations →</div>
+        <section id="labs" className="mt-16">
+          <div className="text-xs uppercase tracking-[0.3em] text-[#8A6D2F]">Working proof</div>
+          <h2 className="mt-2 font-serif text-3xl font-semibold">Live labs</h2>
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4A5A73]">
+            Small, working systems for data sovereignty in Indian banking. Open one,
+            run it, download the evidence.
+          </p>
+          <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
+            {labs.map((lab) => (
+              <a
+                key={lab.href}
+                href={lab.href}
+                className="group rounded-2xl border border-[#E0D5B8] bg-white p-6 transition hover:border-[#C19A3D]"
+              >
+                <div className="flex items-start justify-between">
+                  <span className="rounded-full border border-[#C19A3D] px-2 py-1 text- font-semibold uppercase tracking-widest text-[#8A6D2F]">
+                    {lab.status}
+                  </span>
+                  <span className="text-xs uppercase tracking-widest text-[#7A879C]">{lab.category}</span>
+                </div>
+                <h3 className="mt-4 font-serif text-xl font-semibold group-hover:text-[#8A6D2F]">{lab.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#4A5A73]">{lab.text}</p>
+                <div className="mt-4 text-xs font-semibold uppercase tracking-widest text-[#8A6D2F]">Open lab →</div>
+              </a>
+            ))}
+          </div>
+        </section>
+
+        <section id="contact" className="mt-16 rounded-3xl border border-[#E0D5B8] bg-white px-6 py-10 md:px-12">
+          <div className="text-xs uppercase tracking-[0.3em] text-[#8A6D2F]">Contact</div>
+          <h2 className="mt-2 font-serif text-3xl font-semibold">Start with the assessment</h2>
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#4A5A73]">
+            The fastest way to see how I work: run the data protection assessment,
+            review the evidence pack it produces, then decide what to fix first.
+          </p>
+          <a href="/data-protection-assessment" className="mt-6 inline-block rounded-full bg-[#0F2340] px-5 py-3 text-sm font-semibold text-white hover:bg-[#1B3A66]">
+            Open the assessment
           </a>
+        </section>
 
-          {/* DAY 02 */}
-          <a href="/lab/day-02-risk-taxonomy" className="group p-6 rounded-2xl border border-zinc-800 bg-zinc-900/50 hover:bg-zinc-900 hover:border-cyan-500/30 transition">
-            <div className="flex justify-between items-start">
-              <span className="text-xs px-2 py-1 rounded bg-green-500/10 text-green-300 border border-green-500/20">LIVE</span>
-              <span className="text-xs text-zinc-500">DAY 02</span>
-            </div>
-            <h3 className="mt-4 text-xl font-semibold group-hover:text-cyan-400 transition">Risk Taxonomy + Risk Register</h3>
-            <p className="mt-2 text-sm text-zinc-400">8 risks mapped to Day 01 regs. Downloadable CSV that a bank CRO can actually open.</p>
-            <div className="mt-4 text-xs text-zinc-500">ghoshk.com/lab/day-02-risk-taxonomy →</div>
-          </a>
-
-          {/* DAY 03 - LIVE NOW */}
-          <a href="/lab/day-03-policy-check" className="group p-6 rounded-2xl border border-zinc-800 bg-zinc-900/50 hover:bg-zinc-900 hover:border-cyan-500/30 transition">
-            <div className="flex justify-between items-start">
-              <span className="text-xs px-2 py-1 rounded bg-green-500/10 text-green-300 border border-green-500/20">LIVE</span>
-              <span className="text-xs text-zinc-500">DAY 03 • GOVERNANCE LAYER</span>
-            </div>
-            <h3 className="mt-4 text-xl font-semibold group-hover:text-cyan-400 transition">Policy Check Agent</h3>
-            <p className="mt-2 text-sm text-zinc-400">TS function that blocks Aadhaar/PAN/Payment to us-east-1/eu-west-1. Maps to RBI-2018 + DPDP-16 + RISK-02. OPA-like engine.</p>
-            <div className="mt-4 text-xs text-zinc-500">ghoshk.com/lab/day-03-policy-check →</div>
-          </a>
-
-          {/* DAY 04 - LIVE NOW */}
-          <a href="/lab/day-04-audit-trail" className="group p-6 rounded-2xl border border-zinc-800 bg-zinc-900/50 hover:bg-zinc-900 hover:border-pink-500/30 transition">
-            <div className="flex justify-between items-start">
-              <span className="text-xs px-2 py-1 rounded bg-green-500/10 text-green-300 border border-green-500/20">LIVE</span>
-              <span className="text-xs text-zinc-500">DAY 04 • GOVERNANCE LAYER</span>
-            </div>
-            <h3 className="mt-4 text-xl font-semibold group-hover:text-pink-400 transition">Audit Trail & Tamper-Proof Log</h3>
-            <p className="mt-2 text-sm text-zinc-400">Every BLOCK saved with auditId, timestamp, regId, riskId, hash chain. Export CSV for RBI auditor.</p>
-            <div className="mt-4 text-xs text-zinc-500">ghoshk.com/lab/day-04-audit-trail →</div>
-          </a>
-
-          {/* DAY 05 - LIVE NOW */}
-          <a href="/lab/day-05-sandboxing" className="group p-6 rounded-2xl border border-zinc-800 bg-zinc-900/50 hover:bg-zinc-900 hover:border-orange-500/30 transition">
-            <div className="flex justify-between items-start">
-              <span className="text-xs px-2 py-1 rounded bg-green-500/10 text-green-300 border border-green-500/20">LIVE</span>
-              <span className="text-xs text-zinc-500">DAY 05 • SANDBOXING LAYER</span>
-            </div>
-            <h3 className="mt-4 text-xl font-semibold group-hover:text-orange-400 transition">E2B Sandboxing - Firecracker microVMs</h3>
-            <p className="mt-2 text-sm text-zinc-400">PII never leaves VM. Blocks fetch, fs, console.log(data). Only hash leaves.</p>
-            <div className="mt-4 text-xs text-zinc-500">ghoshk.com/lab/day-05-sandboxing →</div>
-          </a>
-
-
-          {/* CONCEPT LAB */}
-          <a href="/lab/cloud-storage-101" className="group p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30 hover:bg-zinc-900 hover:border-zinc-700 transition">
-            <div className="flex justify-between items-start">
-              <span className="text-xs px-2 py-1 rounded bg-blue-500/10 text-blue-300 border border-blue-500/20">CONCEPT</span>
-              <span className="text-xs text-zinc-500">DATA LAYER</span>
-            </div>
-            <h3 className="mt-4 text-xl font-semibold group-hover:text-blue-400 transition">Cloud Storage 101</h3>
-            <p className="mt-2 text-sm text-zinc-400">S3 vs GCS vs Azure Blob. ap-south-1 vs us-east-1. Where bank data physically lives.</p>
-            <div className="mt-4 text-xs text-zinc-500">ghoshk.com/lab/cloud-storage-101 →</div>
-          </a>
-
-         
-
-        </div>
-
-        <div className="mt-16 pt-8 border-t border-zinc-800 text-xs text-zinc-600">
-          Built in public at G:\dev\sovereign-lab → GitHub → Vercel → ghoshk.com. $0 stack. No hallucinations.
-        </div>
-
+        <footer className="mt-16 border-t border-[#D8CDB4] pt-6 text-xs text-[#7A879C]">
+          © 2026 K Ghosh · ghoshk.com · Compliance Advisory, Risk, Analytics, AI and Technology
+        </footer>
       </div>
     </div>
-  )
+  );
 }
