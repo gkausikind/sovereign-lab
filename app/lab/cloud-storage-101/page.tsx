@@ -2,7 +2,7 @@ export default function Page(){
   return (
     <div className="min-h-screen bg-[#0A0A0B] text-white p-8">
       <div className="max-w-6xl mx-auto">
-        <div className="text-xs tracking-widest text-cyan-400">PROJECT SOVEREIGN // CONCEPT LAB</div>
+        <div className="text-xs tracking-widest text-cyan-400">LIVE LAB // CONCEPT</div>
         <h1 className="mt-2 text-4xl font-bold">Cloud Storage 101 — What banks actually use</h1>
         <p className="mt-3 text-zinc-400 max-w-3xl">S3 is not "【entity-AWS¦canonical_name=AWS】". It's one type of storage. Banks use 4 types across 3 clouds. You use them daily without knowing.</p>
 
@@ -85,8 +85,8 @@ export default function Page(){
         </div>
 
         <div className="mt-8 flex gap-3">
-          <a href="/lab/day-01-regulations" className="px-4 py-2 rounded-xl bg-white text-black text-sm font-semibold">Day 01 Corpus</a>
-          <a href="/lab/day-02-risk-taxonomy" className="px-4 py-2 rounded-xl border border-zinc-700 text-sm">Day 02 Risks</a>
+          <a href="/lab/day-01-regulations" className="px-4 py-2 rounded-xl bg-white text-black text-sm font-semibold">Regulatory Corpus</a>
+          <a href="/lab/day-02-risk-taxonomy" className="px-4 py-2 rounded-xl border border-zinc-700 text-sm">Risk Taxonomy</a>
           <span className="px-4 py-2 rounded-xl border border-dashed border-zinc-700 text-sm text-zinc-500">Next: You will map workflows to these buckets</span>
         </div>
       </div>

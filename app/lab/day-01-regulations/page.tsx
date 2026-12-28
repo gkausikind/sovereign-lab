@@ -5,9 +5,9 @@ export default function Day01() {
     <div className="min-h-screen bg-[#0A0A0B] p-8">
       <div className="max-w-4xl mx-auto">
         <div className="mb-8">
-          <span className="text-xs text-cyan-400 tracking-widest">PROJECT SOVEREIGN // DAY 01</span>
+          <span className="text-xs text-cyan-400 tracking-widest">LIVE LAB // REGULATIONS</span>
           <h1 className="mt-2 text-4xl font-bold text-white">Regulatory Corpus</h1>
-          <p className="mt-2 text-zinc-400">RBI + DPDP Act 2023 + GDPR Art 44-49. Searchable. No hallucinations. Source of truth for all future agents.</p>
+          <p className="mt-2 text-zinc-400">RBI + DPDP Act 2023 + GDPR Art 44-49. Searchable. One searchable source for assessment work.</p>
         </div>
         <RegulationSearch />
         <div className="mt-12 p-4 rounded-xl bg-zinc-900 border border-zinc-800 text-xs text-zinc-500">

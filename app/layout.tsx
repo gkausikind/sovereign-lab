@@ -1,29 +1,33 @@
-
 import type { Metadata } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
+const geistSans = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+
 export const metadata: Metadata = {
-  title: "GhoshK | India Entry Compliance Advisor",
-  description: "For foreign companies entering India: mandatory compliance, MCA, RBI, GST, FEMA - grounded in law, cited by rule ID. By GhoshK, Chartered Accountants.",
-  metadataBase: new URL("https://www.ghoshk.com"),
-  openGraph: {
-    title: "India Entry Compliance Advisor - By GhoshK",
-    description: "Mandatory compliance for foreign companies entering India. MCA, RBI, GST, FEMA, EPFO - with source citations. Audit ready.",
-    url: "https://www.ghoshk.com/india-entry",
-    siteName: "GhoshK",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "India Entry Compliance Advisor - By GhoshK",
-    description: "Mandatory compliance for foreign companies entering India. Audit ready, source cited.",
-  },
+  title: "K Ghosh | Compliance Advisory, Risk, Analytics, AI and Tech",
+  description:
+    "Compliance advisory, risk, analytics, AI governance and technology builds for banks and regulated firms. RBI, DPDP Act 2023 and GDPR, proven with live labs.",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+        {children}
+      </body>
     </html>
   );
 }
