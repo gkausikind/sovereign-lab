@@ -44,7 +44,7 @@ export default function IndiaEntry() {
   return (
     <div className="min-h-screen bg-white text-slate-900">
       <header className="border-b bg-[#0F2040] text-white px-6 py-4 flex justify-between">
-        <div><div className="text-xs tracking-widest text-[#C5A880]">GHOSHK.COM // INDIA ENTRY</div><h1 className="text-2xl font-bold">India Entry Compliance Advisor</h1><p className="text-sm text-slate-300">By GhoshK • Audit Ready • Source Cited • Corpus v1.2 Oct 2026</p></div>
+        <div><a href="/" className="text-xs text-slate-300 hover:text-[#C5A880]">&larr; Home</a><div className="mt-2 text-xs tracking-widest text-[#C5A880]">GHOSHK.COM // INDIA ENTRY</div><h1 className="text-2xl font-bold">India Entry Compliance Advisor</h1><p className="text-sm text-slate-300">By GhoshK • Audit Ready • Source Cited • Corpus v1.2 Oct 2026</p></div>
         <div className="text-right"><div className="text-xs text-slate-300">Corpus v1.2 • Oct 2026</div></div>
       </header>
       <div className="grid lg:grid-cols-[32%_38%_30%] gap-0">

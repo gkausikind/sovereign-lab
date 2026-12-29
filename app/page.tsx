@@ -84,6 +84,7 @@ export default function Home() {
           <nav className="flex items-center gap-5 text-sm font-medium">
             <a href="#services" className="hover:text-[#8A6D2F]">Services</a>
             <a href="#labs" className="hover:text-[#8A6D2F]">Labs</a>
+          <a href="/india-entry" className="hover:text-[#8A6D2F]">India Entry</a>
             <a href="/data-protection-assessment" className="hover:text-[#8A6D2F]">Assessment</a>
             <a href="#contact" className="rounded-full bg-[#0F2340] px-4 py-2 text-white hover:bg-[#1B3A66]">Contact</a>
           </nav>
