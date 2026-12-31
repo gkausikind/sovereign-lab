@@ -4,26 +4,38 @@ const services = [
   {
     name: "Compliance Advisory",
     text: "Regulatory interpretation and control design across RBI, DPDP Act 2023 and GDPR, translated into obligations teams can implement.",
+    href: "/lab/day-01-regulations",
+    cta: "See proof: Regulatory Corpus",
   },
   {
     name: "Risk",
     text: "Risk taxonomy, registers and control mapping that connect regulation to accountable owners and evidence.",
+    href: "/lab/day-02-risk-taxonomy",
+    cta: "See proof: Risk Taxonomy",
   },
   {
     name: "Analytics",
     text: "Decision-grade analysis of compliance, surveillance and portfolio data, with methods a reviewer can reproduce.",
+    href: "/lab/day-04-audit-trail",
+    cta: "See proof: Audit Trail",
   },
   {
     name: "AI",
     text: "AI governance, policy checks and audit trails for models and agents handling regulated data.",
+    href: "/lab/day-03-policy-check",
+    cta: "See proof: Policy Check Agent",
   },
   {
     name: "Technology",
     text: "Working prototypes and production-minded builds that prove the control, not just describe it.",
+    href: "/lab/day-05-sandboxing",
+    cta: "See proof: Sandboxing",
   },
   {
     name: "Data Protection Assessment",
     text: "A structured RBI, DPDP and GDPR assessment that produces an evidence pack and a prioritised fix list.",
+    href: "/data-protection-assessment",
+    cta: "Start assessment",
   },
 ];
 
@@ -156,14 +168,12 @@ export default function Home() {
                   <p className={featured ? "mt-3 text-sm leading-6 text-[#C9D2DE]" : "mt-3 text-sm leading-6 text-[#43536B]"}>
                     {service.text}
                   </p>
-                  {featured && (
-                    <a
-                      href="/data-protection-assessment"
-                      className="mt-5 inline-block text-sm font-semibold text-[#C6A15B] hover:text-white"
-                    >
-                      Start assessment →
-                    </a>
-                  )}
+              <a
+                href={service.href}
+                className={featured ? "mt-5 inline-block text-sm font-semibold text-[#C6A15B] hover:text-white" : "mt-5 inline-block text-sm font-semibold text-[#8A6D2F] hover:text-[#0B1F3A]"}
+              >
+                {service.cta} &rarr;
+              </a>
                 </article>
               );
             })}
