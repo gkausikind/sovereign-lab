@@ -72,27 +72,6 @@ const labs = [
   },
 ];
 
-const demos = [
-  {
-    title: "Data Protection Assessment Demo",
-    text: "Capped demo on sample data. See the method and sample output before any engagement.",
-    href: "/data-protection-assessment",
-    tag: "Sample data",
-  },
-  {
-    title: "Policy Check Agent",
-    text: "Watch regulated data get blocked from leaving approved regions, with regulation mapping.",
-    href: "/lab/day-03-policy-check",
-    tag: "Live lab",
-  },
-  {
-    title: "Audit Trail",
-    text: "Hash-chained decision log, exportable for audit review.",
-    href: "/lab/day-04-audit-trail",
-    tag: "Live lab",
-  },
-];
-
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#F7F3EA] text-[#16283F]">
@@ -217,26 +196,6 @@ export default function Home() {
                 <span className="mt-5 inline-block text-sm font-semibold text-[#C6A15B] group-hover:text-white">
                   Open lab →
                 </span>
-              </a>
-            ))}
-          </div>
-        </section>
-
-        <section id="demos" className="pb-16">
-          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#9A7434]">Demos</p>
-          <h2 className="mt-3 font-serif text-3xl text-[#0B1F3A] md:text-4xl">Try before you engage</h2>
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
-            {demos.map((demo) => (
-              <a
-                key={demo.title}
-                href={demo.href}
-                className="rounded-2xl border border-[#D8CDB4] bg-white/60 p-7 transition hover:border-[#C6A15B]"
-              >
-                <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9A7434]">
-                  {demo.tag}
-                </span>
-                <h3 className="mt-4 font-serif text-xl text-[#0B1F3A]">{demo.title}</h3>
-                <p className="mt-3 text-sm leading-6 text-[#43536B]">{demo.text}</p>
               </a>
             ))}
           </div>
