@@ -33,8 +33,8 @@ export default function PillarCube() {
           animation-play-state: paused;
         }
         @keyframes cubeSpin {
-          from { transform: rotateY(0deg) rotateX(-6deg); }
-          to { transform: rotateY(360deg) rotateX(-6deg); }
+          from { transform: rotateX(-18deg) rotateY(0deg); }
+          to { transform: rotateX(-18deg) rotateY(360deg); }
         }
         .cube-face {
           position: absolute;
@@ -47,16 +47,16 @@ export default function PillarCube() {
           padding: 12px 10px;
           border: 1px solid var(--brass);
           box-sizing: border-box;
-          background: var(--navy);
+          background: linear-gradient(145deg, rgba(255,255,255,0.12), rgba(255,255,255,0.03)), var(--navy);
           overflow: hidden; backface-visibility: hidden;
         }
         .cube-face::before {
           content: "";
           position: absolute;
           inset: 0;
-          background: linear-gradient(to top, rgba(11,15,26,0.88) 0%, rgba(11,15,26,0.35) 55%, rgba(11,15,26,0.15) 100%);
+          background: linear-gradient(to top, rgba(11,15,26,0.45) 0%, rgba(11,15,26,0.12) 55%, rgba(11,15,26,0.04) 100%);
         }
-        .cube-face.right, .cube-face.left { background: var(--ink); }
+        .cube-face.right, .cube-face.left { background: linear-gradient(145deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02)), var(--ink); }
         .cube-face.top, .cube-face.bottom {
           background: var(--ink);
           border-color: var(--brass);
@@ -80,7 +80,7 @@ export default function PillarCube() {
         .cube-face.top    { transform: rotateX(90deg)  translateZ(90px); }
         .cube-face.bottom { transform: rotateX(-90deg) translateZ(90px); }
         @media (prefers-reduced-motion: reduce) {
-          .cube { animation: none; transform: rotateY(20deg) rotateX(-6deg); }
+          .cube { animation: none; transform: rotateY(20deg) rotateX(-18deg); }
         }
       `}</style>
       <div className="cube-scene">
