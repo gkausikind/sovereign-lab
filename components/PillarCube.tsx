@@ -1,10 +1,10 @@
-﻿import React from "react";
+import React from "react";
 
 const FACES = [
-  { key: "front", label: "DATA & ANALYTICS", image: `/images/cube-data.jpg` },
-  { key: "right", label: "COMPLIANCE", image: `/images/cube-compliance.jpg` },
-  { key: "back", label: "RISK MANAGEMENT", image: `/images/cube-risk.jpg` },
-  { key: "left", label: "ARTIFICIAL INTELLIGENCE", image: `/images/cube-ai.jpg` },
+  { key: "front", label: "DATA & ANALYTICS"},
+  { key: "right", label: "COMPLIANCE"},
+  { key: "back", label: "RISK MANAGEMENT"},
+  { key: "left", label: "ARTIFICIAL INTELLIGENCE"},
 ];
 
 export default function PillarCube() {
@@ -17,8 +17,8 @@ export default function PillarCube() {
           justify-content: center;
         }
         .cube-scene {
-          width: 148px;
-          height: 148px;
+          width: 180px;
+          height: 180px;
           perspective: 900px;
           margin: 0 auto;
         }
@@ -38,18 +38,17 @@ export default function PillarCube() {
         }
         .cube-face {
           position: absolute;
-          width: 148px;
-          height: 148px;
+          width: 180px;
+          height: 180px;
           display: flex;
-          align-items: flex-end;
+          align-items: center;
           justify-content: center;
           text-align: center;
           padding: 12px 10px;
-          border: 1px solid var(--accent);
+          border: 1px solid var(--brass);
           box-sizing: border-box;
-          background-size: cover;
-          background-position: center;
-          overflow: hidden;
+          background: var(--navy);
+          overflow: hidden; backface-visibility: hidden;
         }
         .cube-face::before {
           content: "";
@@ -57,28 +56,29 @@ export default function PillarCube() {
           inset: 0;
           background: linear-gradient(to top, rgba(11,15,26,0.88) 0%, rgba(11,15,26,0.35) 55%, rgba(11,15,26,0.15) 100%);
         }
+        .cube-face.right, .cube-face.left { background: var(--ink); }
         .cube-face.top, .cube-face.bottom {
-          background: var(--panel-alt);
-          border-color: var(--line);
+          background: var(--ink);
+          border-color: var(--brass);
         }
         .cube-face.top::before, .cube-face.bottom::before { content: none; }
         .face-label {
           position: relative;
           z-index: 1;
           font-family: 'JetBrains Mono', monospace;
-          font-size: 10.5px;
+          font-size: 12px;
           font-weight: 700;
           letter-spacing: 0.04em;
           color: #fff;
           line-height: 1.4;
           text-shadow: 0 1px 3px rgba(0,0,0,0.6);
         }
-        .cube-face.front  { transform: rotateY(0deg)   translateZ(74px); }
-        .cube-face.back   { transform: rotateY(180deg) translateZ(74px); }
-        .cube-face.right  { transform: rotateY(90deg)  translateZ(74px); }
-        .cube-face.left   { transform: rotateY(-90deg) translateZ(74px); }
-        .cube-face.top    { transform: rotateX(90deg)  translateZ(74px); }
-        .cube-face.bottom { transform: rotateX(-90deg) translateZ(74px); }
+        .cube-face.front  { transform: rotateY(0deg)   translateZ(90px); }
+        .cube-face.back   { transform: rotateY(180deg) translateZ(90px); }
+        .cube-face.right  { transform: rotateY(90deg)  translateZ(90px); }
+        .cube-face.left   { transform: rotateY(-90deg) translateZ(90px); }
+        .cube-face.top    { transform: rotateX(90deg)  translateZ(90px); }
+        .cube-face.bottom { transform: rotateX(-90deg) translateZ(90px); }
         @media (prefers-reduced-motion: reduce) {
           .cube { animation: none; transform: rotateY(20deg) rotateX(-6deg); }
         }
@@ -89,7 +89,7 @@ export default function PillarCube() {
             <div
               className={`cube-face ${f.key}`}
               key={f.key}
-              style={{ backgroundImage: `url(${f.image})` }}
+             
             >
               <div className="face-label">{f.label}</div>
             </div>
