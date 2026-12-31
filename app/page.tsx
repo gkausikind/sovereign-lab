@@ -267,6 +267,12 @@ export default function Home() {
           >
             Run the assessment
           </a>
+          <a
+            href="mailto:kausikbiz26@gmail.com?subject=Consulting%20enquiry%20via%20ghoshk.com"
+            className="mt-4 block w-fit rounded-full border border-[#C6A15B] px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 sm:ml-3 sm:mt-8 sm:inline-block"
+          >
+            kausikbiz26@gmail.com
+          </a>
         </section>
       </div>
 
@@ -278,6 +284,7 @@ export default function Home() {
             <a href="#labs" className="hover:text-[#C6A15B]">Labs</a>
             <a href="/india-entry" className="hover:text-[#C6A15B]">India Entry</a>
             <a href="/data-protection-assessment" className="hover:text-[#C6A15B]">Assessment</a>
+            <a href="mailto:kausikbiz26@gmail.com" className="hover:text-[#C6A15B]">kausikbiz26@gmail.com</a>
           </nav>
         </div>
       </footer>
